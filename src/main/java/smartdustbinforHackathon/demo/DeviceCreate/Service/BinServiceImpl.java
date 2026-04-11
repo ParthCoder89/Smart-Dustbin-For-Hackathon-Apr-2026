@@ -34,8 +34,6 @@ public class BinServiceImpl implements BinService{
         BinData saveData = binRepository.findByDeviceId(deviceId).orElse(null);
         if(saveData != null){
             saveData.setAddress(binDto.getAddress());
-            saveData.setLng(binDto.getLng());
-            saveData.setLat(binDto.getLat());
             saveData.setBatteryLevel(binDto.getBatteryLevel());
             saveData.setDryLevel(binDto.getDryLevel());
             saveData.setWetLevel(binDto.getWetLevel());
