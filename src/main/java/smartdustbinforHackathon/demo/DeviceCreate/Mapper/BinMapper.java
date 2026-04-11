@@ -10,8 +10,6 @@ public class BinMapper {
         BinData binData = new BinData();
 
         binData.setDeviceId(binDto.getDeviceId());
-        binData.setLat(binDto.getLat());
-        binData.setLng(binDto.getLng());
         binData.setAddress(binDto.getAddress());
         binData.setBatteryLevel(binDto.getBatteryLevel());
         binData.setDryLevel(binDto.getDryLevel());
@@ -27,8 +25,6 @@ public class BinMapper {
         BinDto binDto = new BinDto();
 
         binDto.setDeviceId(binData.getDeviceId());
-        binDto.setLng(binData.getLng());
-        binDto.setLat(binData.getLat());
         binDto.setAddress(binData.getAddress());
         binDto.setBatteryLevel(binData.getBatteryLevel());
         binDto.setDryLevel(binData.getDryLevel());
