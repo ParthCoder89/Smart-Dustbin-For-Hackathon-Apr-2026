@@ -1,4 +1,4 @@
-package smartdustbinforHackathon.demo.Dto;
+package smartdustbinforHackathon.demo.DeviceCreate.Dto;
 
 import lombok.AllArgsConstructor;
 import lombok.Getter;
@@ -12,9 +12,7 @@ import lombok.Setter;
 
 public class BinDto {
 
-    String uniqueId;
-    Double longitude;
-    Double latitude;
+    String deviceId;
     String address;
     Integer batteryLevel;
     Integer dryLevel;
