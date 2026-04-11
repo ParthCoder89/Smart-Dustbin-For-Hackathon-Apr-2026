@@ -34,7 +34,7 @@ public class AuthJwtFilter extends OncePerRequestFilter {
 
         if(email != null && SecurityContextHolder.getContext().getAuthentication() == null){
             if(authJwtUtil.validateToken(jwtToken)){
-                String roll = authJwtUtil.extractEmail(jwtToken);
+                String roll = authJwtUtil.extractRole(jwtToken);
 
                 if(roll == null || roll.isEmpty()){
                     roll = "USER";
