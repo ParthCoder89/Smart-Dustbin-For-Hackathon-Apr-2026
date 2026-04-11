@@ -1,7 +1,9 @@
-package smartdustbinforHackathon.demo.Entity;
+package smartdustbinforHackathon.demo.DeviceCreate.Entity;
 
 import jakarta.persistence.*;
 import lombok.*;
+
+import java.time.LocalDateTime;
 
 @Entity
 @Table
@@ -15,21 +17,19 @@ public class BinData {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     Long id;
     @Column(unique = true, nullable = false)
-    String uniqueId;
-    @Column
-    Double longitude;
-    @Column
-    Double latitude;
+    String deviceId;
     @Column
     String address;
     @Column
     Integer batteryLevel;
-    @Column
+    @Column(nullable = true)
     Integer dryLevel;
-    @Column
+    @Column(nullable = true)
     Integer wetLevel;
-    @Column
+    @Column(nullable = true)
     Integer metalLevel;
-    @Column
+    @Column(nullable = true)
     Integer plasticLevel;
+    @Column(nullable = true)
+    LocalDateTime lastUpdated;
 }
